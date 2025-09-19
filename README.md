@@ -23,5 +23,6 @@ Para rodar o projeto localmente, siga os passos abaixo:
    git clone https://github.com/seu-usuario/sistema-gestao-escolar.git 
    
    
+   
 
 
